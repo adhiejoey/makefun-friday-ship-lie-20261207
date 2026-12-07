@@ -1,0 +1,1 @@
+It's 4:47pm on Friday, that failing test was already red on Tuesday, and my rollback plan is just not opening Slack till Monday.
